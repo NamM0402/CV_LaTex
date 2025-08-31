@@ -1,0 +1,194 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[papersize={21cm,40cm}, top=1.5cm, left=0.5in, right=0.5in, bottom=0.5in]{geometry} % Tùy chỉnh kích thước trang
+\usepackage{hyperref}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{calc}
+
+% Định nghĩa chiều rộng cột tùy chỉnh
+\newcolumntype{L}{>{\raggedright\arraybackslash}p{0.45\textwidth}}
+\newcolumntype{C}{>{\centering\arraybackslash}p{0.2\textwidth}}
+\newcolumntype{R}{>{\raggedright\arraybackslash}p{0.35\textwidth}}
+
+% Định nghĩa độ dày cho đường kẻ
+\setlength{\arrayrulewidth}{0.3pt} % Độ dày đường kẻ trong bảng (nhạt hơn)
+\renewcommand{\heavyrulewidth}{1pt} % Độ dày đường kẻ phân chia lớn
+
+% Điều chỉnh khoảng cách và căn chỉnh trong itemize
+\setlist[itemize]{itemsep=0pt, parsep=0pt, topsep=-1em, leftmargin=2em, labelsep=0.5em, align=left}
+
+% Bắt đầu tài liệu
+\begin{document}
+
+% Tiêu đề và thông tin cá nhân
+\begin{center}
+    \textbf{\Large TRAN DANG NAM} \\
+    \vspace{0.05cm}
+    \textit{\large EMBEDDED - IOT} \\
+    \vspace{0.1cm}
+    \begin{tabular}{p{0.5\textwidth} p{0.5\textwidth}}
+        \raggedright
+        Date of birth: 03-02-2002 \\
+        Tel: 0816083202 \\
+        Location: Ha Noi, Viet Nam &
+        \raggedleft
+        \begin{tabular}{l}
+            Email: \href{mailto:trandangnam030202@gmail.com}{trandangnam030202@gmail.com} \\
+            % GitHub: \href{https://github.com/thanhnt2410}{https://github.com/thanhnt2410}
+        \end{tabular} \\
+    \end{tabular}
+\end{center}
+
+% Đường kẻ ngang lớn (đậm hơn)
+\vspace{0.1em}
+\centerline{\rule{\textwidth}{1pt}}
+\vspace{-0.5em}
+
+% EDUCATION
+\section*{EDUCATION}
+\vspace{-0.5em}
+\begin{tabular}{L C R}
+    \textbf{Automation Control Engineering at Hanoi University of Science and Technology} & & Oct 2020 - Sep 2025 \\
+    \begin{minipage}{\dimexpr0.45\textwidth-2\tabcolsep}
+        \textbullet\ \textit{CPA: 2.96}
+    \end{minipage} &
+    % & \\
+    % \midrule
+    % \textbf{Embedded Developer by FPT Software Academy} & & Sep 2024 - Dec 2024 \\
+    % \begin{minipage}{\dimexpr0.45\textwidth-2\tabcolsep}
+    %     \textbullet\ Learn Embedded C \\
+    %     \textbullet\ Code microcontroller ARM Cortex M0 KE16 using CMSIS Library
+    % \end{minipage} &
+    % & \\
+\end{tabular}
+
+% Đường kẻ ngang lớn (đậm hơn)
+\vspace{0.1em}
+\centerline{\rule{\textwidth}{1pt}}
+\vspace{-0.5em}
+
+% SKILL BACKGROUND KNOWLEDGE
+\section*{SKILL BACKGROUND KNOWLEDGE}
+\vspace{-0.5em}
+\begin{tabular}{|p{0.4\textwidth}|p{0.6\textwidth}|}
+    \hline
+    \textbf{Programming} & C/C++, Python, Assembly, Latex \\
+    \hline
+    \textbf{MCU/Computer} & ESP32, STM32,ATmega328 \\
+    \hline
+    \textbf{Language} & English: Vstep B1 \\
+    \hline
+    \textbf{Tool/Simulation} & MATLAB, MATLAB App Designer, Simulink, Proteus, Altium \\
+    \hline
+    \textbf{Library/Framework} & PyQt, OpenCV \\
+    \hline
+    \textbf{Serial Communication Protocol} & One-Wire, I2C, SPI, UART, CAN \\
+    \hline
+    \textbf{Wireless Communication Protocols} & WiFi, BLE, Zigbee, LoRa \\
+    \hline
+\end{tabular}
+
+% Đường kẻ ngang lớn (đậm hơn)
+\vspace{0.1em}
+\centerline{\rule{\textwidth}{1pt}}
+\vspace{-0.5em}
+
+% EXPERIENCE
+\section*{EXPERIENCE}
+\vspace{-0.5em}
+\begin{tabular}{L C R}
+    \textbf{IoT,Embedded - MANDevices Lab HUST} & & 8/2022 - 2/2025 \\
+    Research laboratory of SEEE-HUST: Focus on the hardware, firmware  and algorithm of the Embedded & & \\
+    \midrule
+    \textbf{Teams Support Project} & & 11/2024 - 5/2025 \\
+    Participated in and contributed to the completion of projects and theses related to embedded systems and IoT. & & \\
+\end{tabular}
+
+% Đường kẻ ngang lớn (đậm hơn)
+\vspace{0.1em}
+\centerline{\rule{\textwidth}{1pt}}
+\vspace{0.1em}
+
+% PROJECT
+\section*{PROJECT}
+\vspace{-1em}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Maze-Solving Robot (Personal project)} \\
+    \begin{itemize}[leftmargin=2em, before=\vspace{-1em}]
+        \item Controlled a maze-solving robot using Arduino Nano, MPU6050, and distance sensors.
+        \item Design hardware and code firmware:PID, Kalman Filter, and wall-following algorithm.
+        \item Link:\href{https://github.com/NamM0402/MAZE-BOBOT}{https://github.com/NamM0402/MAZE-BOBOT}
+    \end{itemize}
+    \item \textbf{Cold-Storage-Management-System (Personal Project)} \\
+    \begin{itemize}[leftmargin=2em, before=\vspace{-1em}]
+        \item Description: Designed a system to manage cold storage parameters and enable monitoring via a web server, addressing issues of environmental control and remote oversight.
+        \item Responsibilities: Designed hardware system and coded software using FreeRTOS.
+        \item Algorithms/Features: Phase control algorithm for temperature regulation; real-time monitoring and alerting.
+        \item Link:\href{https://github.com/NamM0402/Cold-Storage-Management-System}{Cold-Storage-Management-System}
+    \end{itemize}
+    \item \textbf{Wireless-Sensor-Network-for-Temperature-and-Humidity-Monitoring (3 Members - Leader)} \\
+    \begin{itemize}[leftmargin=2em, before=\vspace{-1em}]
+        \item Description: Developed a system to manage garden parameters using a node-gateway architecture with LoRa communication and remote parameter monitoring on a server.
+        \item Responsibilities: Designed hardware system for nodes and gateway.
+        \item Algorithms/Features: Data management with conflict resolution; security via CRC; energy-saving Standby mode; node scalability; server data integration.
+        \item Link:\href{https://github.com/NamM0402/Wireless-Sensor-Network-for-Temperature-and-Humidity-Monitoring}{Wireless-Sensor-Network-for-Temperature-and-Humidity-Monitoring}
+    \end{itemize}
+    \item \textbf{Indoor Tracking (3 Members - Member)} \\
+    \begin{itemize}[leftmargin=2em, before=\vspace{-1em}]
+        \item Locate objects in enclosed spaces by wifi signal strength RSSI: Pi Pico, ESP32, MQTT.
+        \item Write Pi Pico code using C programming to receive Wi-Fi signals.
+        \item Use ESP32 to send data to the server and receive data from the server.
+    \end{itemize}
+\end{itemize}
+\vspace{0.1em}
+\centerline{\rule{\textwidth}{1pt}}
+\vspace{0.1em}
+
+% ACTIVITIES
+\section*{ACTIVITIES}
+\vspace{-1em}
+\begin{itemize}[leftmargin=*, topsep=0pt]
+    \item \textbf{IOT Challenge 2024 - FPT SOFTWARE} \\
+    \begin{itemize}[leftmargin=2em, before=\vspace{-1em}]
+        \item \textbf{Team BK Vision} \\
+        \begin{itemize}[leftmargin=2em, before=\vspace{-1em}]
+            \item Design hardware for team's product.
+            \item Code firmware for ESP32 and Pi  
+            \item Languages: C, Python
+        \end{itemize}
+    \end{itemize}
+    \item \textbf{ROBOCON 2024} \\
+    \begin{itemize}[leftmargin=2em, before=\vspace{-1em}]
+        \item \textbf{Team BK GALAXY} \\
+        \begin{itemize}[leftmargin=2em, before=\vspace{-1em}]
+            \item Code firmware for STM32 and Arduino: RTOS, DMA, Bluetooth, I2C, UART, EXTI.
+            \item Languages: C/C++
+        \end{itemize}
+    \end{itemize}
+    \item \textbf{CUOC THI ROBOT ME CUNG-MANDevices Lab HUST } \\
+    \begin{itemize}[leftmargin=2em, before=\vspace{-1em}]
+        \item \textbf{Team PRODUCT} \\
+        \begin{itemize}[leftmargin=2em, before=\vspace{-1em}]
+            \item Code firmware for STM32 and Arduino: RTOS, DMA, Bluetooth, I2C, UART, EXTI.
+             \item Develop a maze-solving algorithm. 
+            \href{https://www.facebook.com/neuralofthings}{https://www.facebook.com/teams Product}
+        \end{itemize}
+    \end{itemize}
+\end{itemize}
+\vspace{0.1em}
+\centerline{\rule{\textwidth}{1pt}}
+\vspace{0.1em}
+
+% ACHIEVEMENTS
+% \section*{ACHIEVEMENTS}
+% \vspace{-1em}
+% \begin{itemize}[leftmargin=*, topsep=0pt]
+%     \item \textbf{Top 20 Best Team Members, IoT Challenge, FPT Software}
+%     \item \textbf{Top 1, KHOI NGHIEP TRE 2024, Academy of Finance}
+% \end{itemize}
+% \vspace{0.1em}
+% \centerline{\rule{\textwidth}{1pt}}
+% \vspace{0.1em}
+
+\end{document}
